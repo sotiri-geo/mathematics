@@ -21,3 +21,9 @@ In progress. Independently found the factorisation for U ⊆ V. Feedback on dist
 Second submission. Both conclusions correct. Found x = 0 after a hint about reversibility. Revise the forward membership statement and express the reverse witness as a point in V outside U.
 
 Third submission · 3(b) complete after feedback. Correctly proved (0,y) ∈ V and (0,y) ∉ U for every real y. The notation correction in 3(a) was not shown again.
+
+## 18 December 2026 · Lecture 1 · Exercise 4 (Inclusion of power sets)
+
+First handwritten attempt · Independently used Lemma 1.5 for the forward direction. Feedback to check X ∈ 𝒫(B) in the penultimate line. In the converse, showed every subset X of A is a subset of B, then drew a conclusion about all of A from an element of X without justification.
+
+Revised converse · Completed with a hint to choose a particular X. Chose X = A and concluded A ⊆ B. Remember that A ⊆ A makes this choice valid. Corollary 1.7 remains open.
