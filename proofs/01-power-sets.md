@@ -1,39 +1,49 @@
-# Week 1 · Can you recover a set from its power set?
+# Lecture 1 · Sets, inclusion and power sets
 
-## Notebook · Reference page
+Can we recover a set from its power set? We will first ask whether taking power sets preserves inclusion in both directions.
 
-Copy these statements first. Leave space for your proofs under 1.6 and 1.7. The numbering belongs to this course.
+*Leave space under Theorem 1.6 and Corollary 1.7 for your proofs in Exercise 4.*
 
 **Notation.** A, B and X are sets. Write ∀ for “for every”, ∃ for “there exists”, ⇒ for “implies” and ⇔ for “if and only if”. The symbol ∅ denotes the set with no elements.
 
-**1.1 · Membership and inclusion.** Write x ∈ A when x is an element of A. Write x ∉ A otherwise. A is a subset of B when every element of A belongs to B.
+**Notation (Negation).** The symbol ¬ means “not”. For any statement P, its negation ¬P is true exactly when P is false. Parentheses show which statement is being negated.
+
+> ¬(x ∈ A) is written x ∉ A.
+>
+> ¬(A ⊆ B) is written A ⊈ B.
+
+**Definition 1.1 (Membership and inclusion).** Write x ∈ A when x is an element of A. Write x ∉ A otherwise. A is a subset of B when every element of A belongs to B.
 
 > A ⊆ B ⇔ ∀x (x ∈ A ⇒ x ∈ B).
 
-**1.2 · Equality criterion.** Two sets are equal exactly when they have the same elements.
+**Proposition 1.2 (Equality criterion).** For all sets A and B,
 
 > A = B ⇔ (A ⊆ B and B ⊆ A).
 
-**1.3 · Power set.** The power set of A is the set of all subsets of A.
+*Proof.* If A = B, every element of A belongs to B and conversely. Thus both inclusions hold by Definition 1.1.
+
+Conversely, suppose A ⊆ B and B ⊆ A. By Definition 1.1, for every x we have x ∈ A if and only if x ∈ B. The sets therefore have exactly the same elements, so A = B by extensionality. □
+
+**Definition 1.3 (Power set).** The power set of A is the set of all subsets of A.
 
 > 𝒫(A) = {X ∣ X ⊆ A}. Equivalently, X ∈ 𝒫(A) ⇔ X ⊆ A.
 
 *Example.* For A = {2, 3}, we have {2} ∈ 𝒫(A) but {2, 4} ∉ 𝒫(A), since 4 ∉ A.
 
-**1.4 · Intersection and union.**
+**Definition 1.4 (Intersection and union).**
 
 > x ∈ A ∩ B ⇔ x ∈ A and x ∈ B.  
 > x ∈ A ∪ B ⇔ x ∈ A or x ∈ B (possibly both).
 
-**1.5 · Lemma (transitivity).** If X ⊆ A and A ⊆ B, then X ⊆ B.
+**Lemma 1.5 (Transitivity of inclusion).** If X ⊆ A and A ⊆ B, then X ⊆ B.
 
 *Proof.* Let x ∈ X be arbitrary. Since X ⊆ A, we have x ∈ A. Since A ⊆ B, we have x ∈ B. Hence X ⊆ B. □
 
-**1.6 · Theorem.** For all sets A and B,
+**Theorem 1.6 (Inclusion of power sets).** For all sets A and B,
 
 > A ⊆ B ⇔ 𝒫(A) ⊆ 𝒫(B).
 
-**1.7 · Corollary.** For all sets A and B, if 𝒫(A) = 𝒫(B), then A = B.
+**Corollary 1.7 (Equality of power sets).** For all sets A and B, if 𝒫(A) = 𝒫(B), then A = B.
 
 ---
 
@@ -43,9 +53,9 @@ Copy these questions onto a fresh page. Keep the reference page open as you work
 
 1. **Membership.** Let S = {∅, {1}}. Decide each claim and justify it in words.  
    (a) ∅ ∈ S   (b) ∅ ⊆ S   (c) {1} ∈ S   (d) {1} ⊆ S.
-2. **Negation.** Write A ⊈ B using ∃, ∈, ∉ and “and”. What would a witness look like? Explain why the proof of 1.5 still works when X = ∅.
+2. **Negation.** Write A ⊈ B using ∃, ∈, ∉ and “and”. What would a witness look like? Explain why the proof of Lemma 1.5 still works when X = ∅.
 3. **Inclusion in the plane.** Let U and V be sets of real ordered pairs (x, y). For U require x − 1 = 0. For V require x² − x = 0. Decide U ⊆ V and V ⊆ U separately. Give a proof or a counterexample for each. (Adapted from Hammack §1.3, exercises 15–16, p. 15.)
-4. **Main proof.** Prove both directions of 1.6. Then use 1.6 to deduce 1.7.
+4. **Main proof.** Prove both directions of Theorem 1.6. Then use it to deduce Corollary 1.7.
 5. **Explore.** Prove 𝒫(A ∩ B) = 𝒫(A) ∩ 𝒫(B). Replace both intersections by unions. Prove or disprove the new assertion. If it fails, which inclusion always holds?
 6. **Optional challenge.** Characterise precisely the pairs A, B for which the union equality holds. Prove necessity and sufficiency.
 

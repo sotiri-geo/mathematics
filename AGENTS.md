@@ -29,8 +29,13 @@ Lean and other proof assistants out of the course unless I ask for them.
   the first lecture's format. Include motivation, precise definitions, an
   example and a non-example, a proved lemma, a theorem, a corollary, three
   unsolved exercises of increasing difficulty and space for my notes.
-  Start with a concise reference page I can copy by hand. Number definitions,
-  lemmas, theorems and corollaries, state all hypotheses and explain notation.
+  Start with a concise reference page I can copy by hand. Use university lecture notes
+  in both chat and files. Give each definition and result a bold heading
+  with its type, number and title, e.g. **Proposition 1.2 (Equality criterion).**
+  Use Definition, Proposition, Lemma, Theorem or Corollary as appropriate.
+  Use one sequence per lecture and preserve existing numbers. Cite results
+  by type and number. State all hypotheses and explain notation. Label proofs
+  and examples separately. Identify assigned proofs by exercise number.
   Give me time to copy and discuss these before setting any exercises.
 - Put the entire problem sheet on a separate page after the notes. Make it
   self-contained so I can work away from the chat and PDFs. Refer back to
@@ -63,5 +68,8 @@ Lean and other proof assistants out of the course unless I ask for them.
   used and what to revisit. Distinguish independent proofs, proofs completed
   with hints, unfinished attempts and solutions read. Preserve my original
   attempts and notes. Never count a proof you supplied as one I wrote.
+- After every progress update, summarise the changes and ask me to confirm
+  before committing and pushing. Wait for my approval, then commit the
+  relevant files and push to the configured remote. Report any sync failure.
 - Close a session with three short lines covering what I established, what
   remains unclear and the next question. Mention any failure to save.
